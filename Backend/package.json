@@ -14,7 +14,7 @@
   },
   "keywords": [],
   "author": "GetStream.io",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.1",
     "@google/generative-ai": "^0.24.1",
